@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Quarry — mine words, chain them</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #171310;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Word Quarry game board"></canvas>
+<p class="sr-only">Word Quarry: click adjacent letter tiles to spell words of 3 or more
+letters, then mine them. Every next word must start with the last letter of
+the word you just mined, and chained words multiply your points. You have
+75 seconds per shift.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
